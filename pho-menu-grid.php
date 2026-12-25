@@ -1,11 +1,13 @@
 <?php
 /**
  * Plugin Name: Pho Menu Grid
- * Plugin URI:  https://ztavi.com/
+ * Plugin URI:  https://github.com/vannamhh/pho-menu-grid
  * Description: Custom Flatsome UX Builder elements for displaying Pho Menu Tabs, Grid and Showcase (CPT based).
  * Version:     3.2.0
- * Author:      VN
+ * Author:      Hoang Nam
+ * Author URI:  https://github.com/vannamhh
  * License:     GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
  * Text Domain: pho-menu-grid
  * Requires PHP: 7.4
  *
